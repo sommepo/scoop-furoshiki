@@ -1,0 +1,30 @@
+{
+    "version": "0.6.3.1",
+    "description": "A game platform with text hooking overlays built in to the games themselves, for Japanese sentence mining.",
+    "homepage": "https://github.com/sommepo/furoshiki",
+    "license": "GPL-3.0-only",
+    "notes": "Settings, dictionaries, saves and downloaded cores are kept in %LOCALAPPDATA%\\Furoshiki, so updating or uninstalling keeps them.",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/sommepo/furoshiki/releases/download/v0.6.3.1/Furoshiki-0.6.3.1-windows.zip",
+            "hash": "960a140c6f319090ac6d91037a4f76520f09c9e8c448807d725b4b27b07cc4a7"
+        }
+    },
+    "extract_dir": "Furoshiki",
+    "shortcuts": [
+        [
+            "Furoshiki.exe",
+            "Furoshiki"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/sommepo/furoshiki"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/sommepo/furoshiki/releases/download/v$version/Furoshiki-$version-windows.zip"
+            }
+        }
+    }
+}
